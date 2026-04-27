@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Pendaftaran</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <nav>
+        <a href="./index.html">Beranda</a>
+        <a href="./form.html">Daftar Anggota</a>
+        <a href="./gallery.html">Multimedia</a>
+    </nav>
+
+    <div class="container">
+        <h1>Form Anggota Baru</h1>
+        <p>Silakan isi data diri Anda di bawah ini:</p>
+        
+        <form id="formDaftar">
+            <label>Nama Lengkap:</label>
+            <input type="text" id="inputNama" required>
+
+            <label>Alamat Email:</label>
+            <input type="email" id="inputEmail" required>
+
+            <label>Bidang Minat:</label>
+            <select id="inputMinat" required>
+                <option value="">-- Pilih Minat --</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Mobile Development">Mobile Development</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+
+            <button type="submit">Simpan Pendaftaran</button>
+        </form>
+
+        <div id="hasilInput" style="display: none; margin-top: 20px; padding: 15px; background: #e9ecef; border-radius: 5px;">
+        </div>
+
+        <br><br>
+        <a href="./index.html"><button style="background-color: #6c757d; width: 100%;">Kembali ke Beranda</button></a>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

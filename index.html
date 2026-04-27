@@ -1,16 +1,34 @@
 <!DOCTYPE html>
-<html lang="id">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>EduTech App</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Tech Community</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+    <nav>
+        <a href="./index.html">Beranda</a>
+        <a href="./form.html">Daftar Anggota</a>
+        <a href="./gallery.html">Multimedia</a>
+    </nav>
 
-<div class="menu">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="features.html">Fitur</a>
-    <a href="contact.html">Kontak</a>
-</div>
+    <div class="container">
+        <h1>Tech Community</h1>
+        <p>Tech Community adalah tempat berkumpulnya para pelajar dan mahasiswa IT untuk belajar, berbagi ilmu, dan berkolaborasi dalam berbagai proyek teknologi.</p>
+        
+        <h2>Daftar Anggota Saat Ini</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Lengkap</th>
+                    <th>Email</th>
+                    <th>Bidang Minat</th>
+                    <th>Aksi</th> </tr>
+            </thead>
+            <tbody id="tabelAnggota">
+                </tbody>
+        </table>
+    </div>
 
+    <script src="./script.js"></script>
+</body>
+</html>
